@@ -1,0 +1,1 @@
+The find_object package uses a clustering based algorithm to detect sources in the FOV
