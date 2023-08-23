@@ -1,1 +1,1 @@
-Welcome to the pyfind_objects wiki!
+The find_object package performs clustering  to find sources in the given science image. 
