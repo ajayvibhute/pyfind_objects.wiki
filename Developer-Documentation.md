@@ -6,8 +6,8 @@ The find_object package performs clustering to find sources in the science file 
 # Clustering Algorithm:
 The clustering algorithm groups all the pixels within certain distance, having intensity (also referred as flux) more than threshold * RMS. The procedure starts by flagging all the pixels above the threshold * RMS. The flagged pixels are now provided as an input to the clustering algorithm. The algorithm first checks if any cluster is already exists or not. If no cluster exists, then a new cluster with the current point as a center is created. If cluster/s exists, then the distance of the point from the center is computed. The pixel is added to the current cluster if distance is less than the distance threshold. The procedure is repeated for all the clusters. If the pixel is not added to any of the cluster then a new cluster is created. Two types of distances are computed, Euclidean and Celestial. The Celestial distance computation involves more arithmetic operations so it is slower as compared to the Euclidean distance computation.   
 
-
-# Classes and their roles
+![Flowchart clustering algorithm](https://docs.google.com/drawings/d/1Ocp29bsVYc-226e5r2YE89KKbjJPiIhzIP5wFlXZtmo/edit?usp=sharing)
+# Classes and their roles![](https://ashleyfurniture.scene7.com/is/image/AshleyFurniture/A600000935_1?$AFHS-PDP-Zoomed$)
 The package is mainly divided into four classes,
 
 * ImageFile: It is top level class and interfaces with users. The class provides functionality to accept the user inputs, process the images, compute spectral index, save source catalog, plot images and spectra. The class also provides the functionality to cleanup the clusters. 
