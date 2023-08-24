@@ -30,18 +30,18 @@ List of methods:
 * ## Image: 
 This class holds information about the source image and provide functions to perform flagging, clustering, merge clusters, plotting image
 1. read_input(): Reads the input image and RMS file. The method also provides an optional argument to pass the hud number of an extension
-2.flag_pixels(): Flags all pixels which are above threshold *RMS. Here, threshold is a configurable argument and can be changed as required
-3.find_clusters(): This function performs the core task to find the cluster using the clustering algorithm described above
-4.merge_clusters(): If distance between two clusters is less then distance threshold, these two clusters are assumed to be part of single big cluster. This cluster performs merging of two clusters. After merging the clusters, center of the cluster is updated to the center having the maximum flux.
-5.plot_image(): Plots the image and cluster on top of the image
-6.copy_clusters(): As the clustering is performed on the image with lowest frequency, the clusters found are copied to images with other frequencies. The function performs a check on the flux. A pixel is kept in the cluster only if its flux satisfies the flagging condition.
+2. flag_pixels(): Flags all pixels which are above threshold *RMS. Here, threshold is a configurable argument and can be changed as required
+3. find_clusters(): This function performs the core task to find the cluster using the clustering algorithm described above
+4. merge_clusters(): If distance between two clusters is less then distance threshold, these two clusters are assumed to be part of single big cluster. This cluster performs merging of two clusters. After merging the clusters, center of the cluster is updated to the center having the maximum flux.
+5. plot_image(): Plots the image and cluster on top of the image
+6. copy_clusters(): As the clustering is performed on the image with lowest frequency, the clusters found are copied to images with other frequencies. The function performs a check on the flux. A pixel is kept in the cluster only if its flux satisfies the flagging condition.
 
 * ## Cluster
 This class holds information about the clusters and performs operations on the cluster
-1.init_center(): Initializes the center and create an instance of WCS 
-2.create_cluster(): Creates a new cluster
-3.add_pixel: Adds pixel to the existing cluster
-4.compute_distance: compute distance of a pixel from the center of the cluster or all pixels (depending) on the flag used and returns the minimum distance
+1. init_center(): Initializes the center and create an instance of WCS 
+2. create_cluster(): Creates a new cluster
+3. add_pixel: Adds pixel to the existing cluster
+4. compute_distance: compute distance of a pixel from the center of the cluster or all pixels (depending) on the flag used and returns the minimum distance
 
 
 
