@@ -1,7 +1,7 @@
-#General Overview:
+# General Overview:
 The find_object package performs clustering to find sources in the science file with lowest frequency. Once, the sources are detected, using the information about the sources, intensity for that source in other frequency is computed. The procedure is repeated for all the frequencies. The package also provides methods to plot image, save source catalog, plot source spectrum, save source spectrum. 
 
-# Algorithm:
+# Flow chart:
 
 # Clustering Algorithm:
 The clustering algorithm groups all the pixels within certain distance, having intensity (also referred as flux) more than threshold * RMS. The procedure starts by flagging all the pixels above the threshold * RMS. The flagged pixels are now provided as an input to the clustering algorithm. The algorithm first checks if any cluster is already exists or not. If no cluster exists, then a new cluster with the current point as a center is created. If cluster/s exists, then the distance of the point from the center is computed. The pixel is added to the current cluster if distance is less than the distance threshold. The procedure is repeated for all the clusters. If the pixel is not added to any of the cluster then a new cluster is created. Two types of distances are computed, Euclidean and Celestial. The Celestial distance computation involves more arithmetic operations so it is slower as compared to the Euclidean distance computation.   
